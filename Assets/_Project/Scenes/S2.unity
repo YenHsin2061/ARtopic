@@ -248,14 +248,14 @@ RectTransform:
   m_GameObject: {fileID: 219122810}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.55, y: 2.55, z: 2.55}
+  m_LocalScale: {x: 4.184295, y: 4.184295, z: 4.184295}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 2028120543}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 57.36}
+  m_AnchoredPosition: {x: 0, y: -25.313}
   m_SizeDelta: {x: 100, y: 101.18}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &219122812
@@ -278,7 +278,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -6415649246072548017, guid: 27834320931067c4b9127246cba948d2, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b230d6925ef46f641bcb333f7ea69a4f, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -402,14 +402,14 @@ RectTransform:
   m_GameObject: {fileID: 1492802471}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3.0108, y: 3.0108, z: 3.0108}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2028120543}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 95, y: -138.1}
+  m_AnchoredPosition: {x: -5.5401, y: -37.56}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1492802473
@@ -432,7 +432,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -3092956421908063085, guid: 9165684ccdf1afe45b06edbd1d7632ea, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 366e4f8d5c5f1844fa0f8f36b98f3758, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -726,7 +726,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 4031670114455337603, guid: 14313135a6a46094cbdcab0e01c6e628, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b190f9098d933f645896779e9f9b23dd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
