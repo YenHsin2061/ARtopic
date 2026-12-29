@@ -315,7 +315,7 @@ GameObject:
   - component: {fileID: 686292332}
   - component: {fileID: 686292331}
   m_Layer: 5
-  m_Name: Buttonstart
+  m_Name: BtnConfirm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -729,7 +729,7 @@ GameObject:
   - component: {fileID: 2021057094}
   - component: {fileID: 2021057093}
   m_Layer: 5
-  m_Name: Buttonleave
+  m_Name: BtnCancel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -848,7 +848,7 @@ GameObject:
   - component: {fileID: 2028120545}
   - component: {fileID: 2028120544}
   m_Layer: 5
-  m_Name: Panel
+  m_Name: PnlScanning
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
